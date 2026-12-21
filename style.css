@@ -108,7 +108,7 @@ h2 { font-size: clamp(1.9rem, 4vw, 3rem); line-height: 1.1; letter-spacing: -1px
   border: 1px solid var(--line); cursor: pointer; text-align: left; padding: 0; color: inherit; font: inherit; transition: transform .35s, border-color .35s, box-shadow .35s; }
 .wcard.big { grid-column: span 6; }
 .wcard.small { grid-column: span 3; }
-.wcard .cover.fit img { object-fit: contain; background: #0a1022; }
+.wcard .cover.fit img { object-fit: contain; background: #0a1022; padding-top: 58px; }
 .wcard.small h3 { font-size: 1.12rem; }
 .wcard.small p { font-size: .88rem; }
 .wcard:hover, .wcard:focus-visible { transform: translateY(-6px); border-color: var(--c); box-shadow: 0 30px 70px -30px var(--c); outline: none; }
@@ -205,7 +205,7 @@ h2 { font-size: clamp(1.9rem, 4vw, 3rem); line-height: 1.1; letter-spacing: -1px
   .t-ai, .t-linux { grid-column: span 2; grid-row: span 1; } .t-mcu, .t-robot { grid-column: span 1; } .t-stats { grid-column: span 2; }
   .wcard, .wcard.big { grid-column: span 6; }
 .wcard.small { grid-column: span 3; }
-.wcard .cover.fit img { object-fit: contain; background: #0a1022; }
+.wcard .cover.fit img { object-fit: contain; background: #0a1022; padding-top: 58px; }
 .wcard.small h3 { font-size: 1.12rem; }
 .wcard.small p { font-size: .88rem; }
   .case-grid { grid-template-columns: 1fr; }

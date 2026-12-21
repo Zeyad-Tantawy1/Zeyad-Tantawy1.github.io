@@ -172,7 +172,7 @@ const VIZ = {
 
 /* ========================= work grid + case studies ========================= */
 $("#workGrid").innerHTML = CASES.map((c, i) => `
-  <button class="wcard reveal ${i < 2 ? "big" : "small"}" style="--c:${c.c}" data-id="${c.id}" aria-label="Open case study: ${esc(c.title)}">
+  <button class="wcard reveal big" style="--c:${c.c}" data-id="${c.id}" aria-label="Open case study: ${esc(c.title)}">
     <div class="cover ${c.cover.endsWith(".svg") ? "fit" : ""}"><img src="${c.cover}" alt="" loading="lazy"></div>
     <div class="wmetric"><b>${esc(c.metric[0])}</b><span>${esc(c.metric[1])}</span></div>
     <div class="wmeta"><span class="warea">${esc(c.area)} · ${c.year}</span><h3>${esc(c.title)}</h3><p>${esc(c.hook)}</p><span class="open">read case study →</span></div>
