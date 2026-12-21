@@ -62,8 +62,8 @@ Goal: run intelligent models on real, resource-constrained devices.`,
   contact: () => `email     <a href="mailto:zeyadtantawy1@gmail.com">zeyadtantawy1@gmail.com</a>
 linkedin  <a href="https://www.linkedin.com/in/zeyad-tantawy/" target="_blank" rel="noopener">linkedin.com/in/zeyad-tantawy</a>
 github    <a href="https://github.com/Zeyad-Tantawy1" target="_blank" rel="noopener">github.com/Zeyad-Tantawy1</a>`,
-  cv: () => `I have three versions: <span class="hl">AI / ML</span>, <span class="am">Embedded Linux & Edge AI</span>, <span class="pk">Robotics</span>.
-Email me which role it's for and I'll send the right one → <a href="mailto:zeyadtantawy1@gmail.com?subject=CV%20request">request CV</a>`,
+  cv: () => `Three versions, pick the one for the role:
+  <a href="assets/cv/Zeyad_Tantawy_CV_AI_ML.pdf" download>AI / ML</a>  ·  <a href="assets/cv/Zeyad_Tantawy_CV_EdgeAI_EmbeddedLinux.pdf" download>Edge AI & Embedded Linux</a>  ·  <a href="assets/cv/Zeyad_Tantawy_CV_Robotics.pdf" download>Robotics</a>`,
   github: () => { open("https://github.com/Zeyad-Tantawy1", "_blank"); return "opening github…"; },
   linkedin: () => { open("https://www.linkedin.com/in/zeyad-tantawy/", "_blank"); return "opening linkedin…"; },
   clear: () => { out.innerHTML = ""; return null; },

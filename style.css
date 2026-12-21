@@ -153,6 +153,12 @@ h2 { font-size: clamp(1.9rem, 4vw, 3rem); line-height: 1.1; letter-spacing: -1px
 .talk h2 { max-width: 820px; margin-left: auto; margin-right: auto; }
 .talk .sub { margin: 0 auto 30px; }
 .talk-row { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; }
+.cv-row { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 10px; margin-top: 26px; }
+.cv-label { color: var(--muted); font-size: .85rem; margin-right: 4px; }
+.cvbtn { display: inline-flex; align-items: center; gap: 10px; padding: 9px 16px; border-radius: 12px; font-weight: 600; font-size: .92rem;
+  border: 1px solid color-mix(in srgb, var(--c) 50%, transparent); background: color-mix(in srgb, var(--c) 8%, transparent); color: var(--text); transition: transform .2s, border-color .2s, background .2s; }
+.cvbtn i { font-style: normal; font-family: var(--mono); font-size: .72rem; color: var(--c); }
+.cvbtn:hover { transform: translateY(-2px); border-color: var(--c); background: color-mix(in srgb, var(--c) 16%, transparent); }
 .mail { display: inline-flex; align-items: center; gap: 14px; background: var(--panel); border: 1px solid var(--line2); color: var(--text); border-radius: 12px; padding: 12px 16px; cursor: pointer; font-size: .95rem; }
 .mail b { font-family: var(--mono); font-size: .75rem; color: #05070f; background: var(--cyan); border-radius: 6px; padding: 2px 8px; }
 .foot { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 10px; padding: 26px clamp(18px, 5vw, 70px); border-top: 1px solid var(--line); color: var(--muted); font-size: .85rem; }
