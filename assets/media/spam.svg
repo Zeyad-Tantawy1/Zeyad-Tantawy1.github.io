@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="540" height="250" viewBox="0 0 540 250">
+  <rect width="540" height="250" fill="#0a1022"/>
+  <rect x="0" y="0" width="540" height="250" rx="12" fill="#020617" fill-opacity="0.6"/>
+  <g transform="translate(60,83.0)"><rect width="120" height="84" rx="8" fill="#0f172a" stroke="#22d3ee" stroke-width="2"/><path d="M0 4 L60 48 L120 4" fill="none" stroke="#22d3ee" stroke-width="2"/><text x="60" y="110" text-anchor="middle" font-family="'Fira Code','JetBrains Mono',Consolas,monospace" font-size="12" fill="#64748b">EN + AR</text></g>
+  <text x="220.0" y="49" font-family="'Fira Code','JetBrains Mono',Consolas,monospace" font-size="12" fill="#64748b">RF</text>
+  <rect x="268.0" y="37" width="0" height="16" rx="5" fill="#22d3ee" fill-opacity="0.8"><animate attributeName="width" values="0;157;157" keyTimes="0;0.4;1" dur="4s" begin="0.0s" repeatCount="indefinite"/></rect>
+  <text x="456.0" y="49" font-family="'Fira Code','JetBrains Mono',Consolas,monospace" font-size="12" fill="#e2e8f0">98.7%</text>
+  <text x="220.0" y="83" font-family="'Fira Code','JetBrains Mono',Consolas,monospace" font-size="12" fill="#64748b">SVM</text>
+  <rect x="268.0" y="71" width="0" height="16" rx="5" fill="#818cf8" fill-opacity="0.8"><animate attributeName="width" values="0;148;148" keyTimes="0;0.4;1" dur="4s" begin="0.2s" repeatCount="indefinite"/></rect>
+  <text x="456.0" y="83" font-family="'Fira Code','JetBrains Mono',Consolas,monospace" font-size="12" fill="#e2e8f0">98.2%</text>
+  <text x="220.0" y="117" font-family="'Fira Code','JetBrains Mono',Consolas,monospace" font-size="12" fill="#64748b">GRU</text>
+  <rect x="268.0" y="105" width="0" height="16" rx="5" fill="#e879f9" fill-opacity="0.8"><animate attributeName="width" values="0;148;148" keyTimes="0;0.4;1" dur="4s" begin="0.4s" repeatCount="indefinite"/></rect>
+  <text x="456.0" y="117" font-family="'Fira Code','JetBrains Mono',Consolas,monospace" font-size="12" fill="#e2e8f0">98.2%</text>
+  <text x="220.0" y="151" font-family="'Fira Code','JetBrains Mono',Consolas,monospace" font-size="12" fill="#64748b">LSTM</text>
+  <rect x="268.0" y="139" width="0" height="16" rx="5" fill="#e879f9" fill-opacity="0.8"><animate attributeName="width" values="0;146;146" keyTimes="0;0.4;1" dur="4s" begin="0.6000000000000001s" repeatCount="indefinite"/></rect>
+  <text x="456.0" y="151" font-family="'Fira Code','JetBrains Mono',Consolas,monospace" font-size="12" fill="#e2e8f0">98.1%</text>
+  <text x="220.0" y="185" font-family="'Fira Code','JetBrains Mono',Consolas,monospace" font-size="12" fill="#64748b">NB</text>
+  <rect x="268.0" y="173" width="0" height="16" rx="5" fill="#64748b" fill-opacity="0.8"><animate attributeName="width" values="0;101;101" keyTimes="0;0.4;1" dur="4s" begin="0.8s" repeatCount="indefinite"/></rect>
+  <text x="456.0" y="185" font-family="'Fira Code','JetBrains Mono',Consolas,monospace" font-size="12" fill="#e2e8f0">95.6%</text>
+</svg>
