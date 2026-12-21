@@ -260,3 +260,15 @@ $("#copyMail").addEventListener("click", async () => {
   setTimeout(() => $("#copyLabel").textContent = "copy", 1800);
 });
 $("#year").textContent = new Date().getFullYear();
+
+/* nav: highlight the section currently on screen */
+(() => {
+  const links = [...document.querySelectorAll('.nav nav a[href^="#"]:not(.nav-cta)')];
+  const map = new Map(links.map(a => [a.getAttribute("href").slice(1), a]));
+  const io = new IntersectionObserver(es => es.forEach(e => {
+    if (!e.isIntersecting) return;
+    links.forEach(a => a.classList.remove("active"));
+    map.get(e.target.id)?.classList.add("active");
+  }), { rootMargin: "-45% 0px -50% 0px" });
+  map.forEach((_, id) => { const el = document.getElementById(id); if (el) io.observe(el); });
+})();
