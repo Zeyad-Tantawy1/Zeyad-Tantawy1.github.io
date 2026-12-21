@@ -4,202 +4,151 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Zeyad Tantawy — AI · Embedded Linux · Robotics</title>
-  <meta name="description" content="Portfolio of Zeyad Tantawy: AI engineer working on embedded Linux (Yocto, Qt6), robotics (ROS 2, Nav2) and machine learning. Computer Science (AI) graduate, Cairo.">
+  <meta name="description" content="Zeyad Tantawy — AI engineer taking machine learning from the notebook to embedded Linux boards, microcontrollers and ROS 2 robots. Cairo, Egypt.">
   <meta property="og:title" content="Zeyad Tantawy — AI · Embedded Linux · Robotics">
-  <meta property="og:description" content="Machine learning, embedded Linux and ROS 2 robotics projects.">
+  <meta property="og:description" content="Case studies in ROS 2 robotics, Yocto + Qt6, AVR firmware and machine learning.">
   <meta property="og:type" content="website">
   <meta name="theme-color" content="#070b16">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800;900&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <canvas id="circuit" aria-hidden="true"></canvas>
+  <canvas id="bg" aria-hidden="true"></canvas>
+  <div class="cursor-glow" aria-hidden="true"></div>
 
   <header class="nav">
-    <a class="logo" href="#top"><span class="mono">&lt;</span>ZT<span class="mono">/&gt;</span></a>
+    <a class="logo" href="#top"><span>&lt;</span>ZT<span>/&gt;</span></a>
     <nav>
-      <a href="#about"><span>01</span>About</a>
-      <a href="#projects"><span>02</span>Projects</a>
-      <a href="#more"><span>03</span>More</a>
-      <a href="#stack"><span>04</span>Stack</a>
-      <a href="#journey"><span>05</span>Journey</a>
-      <a href="#contact"><span>06</span>Contact</a>
+      <a href="#what">What I do</a>
+      <a href="#work">Work</a>
+      <a href="#more">Also built</a>
+      <a href="#path">Path</a>
+      <a class="nav-cta" href="#talk">Let's talk</a>
     </nav>
   </header>
 
   <main id="top">
-    <!-- ================= HERO ================= -->
+    <!-- ============ HERO: pitch + live terminal ============ -->
     <section class="hero">
-      <div class="hero-text">
-        <p class="hello mono">// HELLO, WORLD — I'M</p>
-        <h1 class="grad">Zeyad Tantawy</h1>
-        <p class="roles">
-          <span class="role-static">I build</span>
-          <span class="role" id="role">machine learning models</span>
-        </p>
-        <div class="terminal" aria-label="terminal">
-          <div class="term-bar"><i></i><i></i><i></i><span class="mono">zeyad@lab: ~</span></div>
-          <pre class="mono" id="term"></pre>
+      <div class="pitch">
+        <div class="status"><i></i>Open to work · Cairo, Egypt · on-site / hybrid / remote</div>
+        <h1>I take AI from the <span class="grad">notebook</span> to the <span class="grad">hardware</span>.</h1>
+        <p class="sub">I'm <b>Zeyad Tantawy</b> — a Computer Science (AI) graduate who builds ML models, embedded Linux
+          images, bare-metal firmware and robots that navigate on their own.</p>
+        <div class="badges">
+          <span>ROS 2 · Nav2</span><span>Yocto · Qt6</span><span>Embedded C · AVR</span><span>PyTorch · TensorFlow</span>
         </div>
         <div class="cta">
-          <a class="btn primary" href="#projects">View projects</a>
-          <a class="btn" href="https://github.com/Zeyad-Tantawy1" target="_blank" rel="noopener">GitHub</a>
-          <a class="btn" href="https://www.linkedin.com/in/zeyad-tantawy/" target="_blank" rel="noopener">LinkedIn</a>
+          <a class="btn primary" href="#work">See case studies</a>
+          <a class="btn ghost" href="#talk">Get in touch</a>
         </div>
       </div>
 
-      <svg class="hero-art" viewBox="600 40 560 300" aria-hidden="true">
-        <defs>
-          <linearGradient id="trace" x1="0" y1="0" x2="1" y2="0">
-            <stop offset="0" stop-color="#22d3ee" stop-opacity="0.2"/><stop offset="1" stop-color="#a78bfa" stop-opacity="0.55"/>
-          </linearGradient>
-          <radialGradient id="hglow" cx="0.5" cy="0.5" r="0.5">
-            <stop offset="0" stop-color="#22d3ee" stop-opacity="0.45"/><stop offset="1" stop-color="#22d3ee" stop-opacity="0"/>
-          </radialGradient>
-        </defs>
-        <circle cx="930" cy="190" r="200" fill="url(#hglow)"/>
-        <g stroke="url(#trace)" stroke-width="2" fill="none">
-          <path id="p1" d="M 870 180 H 800 V 110 H 740"/><path id="p2" d="M 870 200 H 790 V 250 H 730"/>
-          <path id="p3" d="M 990 170 H 1040 L 1080 120"/><path id="p4" d="M 990 210 H 1050 L 1085 255"/>
-          <path id="p5" d="M 930 140 V 80 H 980"/><path id="p6" d="M 930 250 V 300 H 860"/>
-        </g>
-        <g fill="#22d3ee">
-          <circle r="3.5"><animateMotion dur="2.4s" repeatCount="indefinite"><mpath href="#p1"/></animateMotion></circle>
-          <circle r="3.5"><animateMotion dur="3.1s" begin="0.6s" repeatCount="indefinite"><mpath href="#p2"/></animateMotion></circle>
-          <circle r="3.5" fill="#e879f9"><animateMotion dur="2.2s" begin="0.3s" repeatCount="indefinite"><mpath href="#p3"/></animateMotion></circle>
-          <circle r="3.5" fill="#e879f9"><animateMotion dur="2.8s" begin="1s" repeatCount="indefinite"><mpath href="#p4"/></animateMotion></circle>
-          <circle r="3"><animateMotion dur="2s" begin="0.2s" repeatCount="indefinite"><mpath href="#p5"/></animateMotion></circle>
-          <circle r="3" fill="#a78bfa"><animateMotion dur="2.6s" begin="0.9s" repeatCount="indefinite"><mpath href="#p6"/></animateMotion></circle>
-        </g>
-        <g stroke="#818cf8" stroke-opacity="0.35" stroke-width="1.2">
-          <line x1="660" y1="95" x2="740" y2="110"/><line x1="660" y1="95" x2="730" y2="250"/><line x1="660" y1="175" x2="740" y2="110"/>
-          <line x1="660" y1="175" x2="730" y2="250"/><line x1="660" y1="255" x2="740" y2="110"/><line x1="660" y1="255" x2="730" y2="250"/>
-          <line x1="660" y1="95" x2="700" y2="175"/><line x1="660" y1="255" x2="700" y2="175"/><line x1="700" y1="175" x2="740" y2="110"/><line x1="700" y1="175" x2="730" y2="250"/>
-        </g>
-        <g fill="#0f172a" stroke="#818cf8" stroke-width="2">
-          <circle cx="660" cy="95" r="9"><animate attributeName="fill" values="#0f172a;#818cf8;#0f172a" dur="3s" repeatCount="indefinite"/></circle>
-          <circle cx="660" cy="175" r="9"><animate attributeName="fill" values="#0f172a;#818cf8;#0f172a" dur="3s" begin="0.5s" repeatCount="indefinite"/></circle>
-          <circle cx="660" cy="255" r="9"><animate attributeName="fill" values="#0f172a;#818cf8;#0f172a" dur="3s" begin="1s" repeatCount="indefinite"/></circle>
-          <circle cx="700" cy="175" r="10"><animate attributeName="fill" values="#0f172a;#22d3ee;#0f172a" dur="3s" begin="1.4s" repeatCount="indefinite"/></circle>
-          <circle cx="740" cy="110" r="9"><animate attributeName="fill" values="#0f172a;#22d3ee;#0f172a" dur="3s" begin="1.8s" repeatCount="indefinite"/></circle>
-          <circle cx="730" cy="250" r="9"><animate attributeName="fill" values="#0f172a;#22d3ee;#0f172a" dur="3s" begin="2.1s" repeatCount="indefinite"/></circle>
-        </g>
-        <g stroke="#475569" stroke-width="3">
-          <line x1="890" y1="140" x2="890" y2="128"/><line x1="910" y1="140" x2="910" y2="128"/><line x1="950" y1="140" x2="950" y2="128"/><line x1="970" y1="140" x2="970" y2="128"/>
-          <line x1="890" y1="250" x2="890" y2="262"/><line x1="910" y1="250" x2="910" y2="262"/><line x1="950" y1="250" x2="950" y2="262"/><line x1="970" y1="250" x2="970" y2="262"/>
-        </g>
-        <rect x="870" y="140" width="120" height="110" rx="12" fill="#0f172a" stroke="#22d3ee" stroke-width="2">
-          <animate attributeName="stroke-opacity" values="1;0.45;1" dur="2.5s" repeatCount="indefinite"/>
-        </rect>
-        <text x="930" y="190" text-anchor="middle" class="svg-mono" font-size="18" font-weight="700" fill="#e2e8f0">AI</text>
-        <text x="930" y="212" text-anchor="middle" class="svg-mono" font-size="11" fill="#64748b">EDGE · MCU</text>
-        <g transform="translate(1100,185)">
-          <circle r="62" fill="none" stroke="#e879f9" stroke-opacity="0.15"/>
-          <circle r="42" fill="none" stroke="#e879f9" stroke-opacity="0.2" stroke-dasharray="4 6"/>
-          <g><path d="M0 0 L62 -14 A64 64 0 0 1 62 14 Z" fill="#e879f9" fill-opacity="0.28"/>
-            <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="3s" repeatCount="indefinite"/></g>
-          <rect x="-20" y="-15" width="40" height="30" rx="7" fill="#0f172a" stroke="#e879f9" stroke-width="2"/>
-          <circle r="6" fill="#e879f9"/>
-        </g>
-        <text x="700" y="320" text-anchor="middle" class="svg-mono" font-size="11" fill="#64748b" letter-spacing="2">MODEL</text>
-        <text x="930" y="320" text-anchor="middle" class="svg-mono" font-size="11" fill="#64748b" letter-spacing="2">HARDWARE</text>
-        <text x="1100" y="320" text-anchor="middle" class="svg-mono" font-size="11" fill="#64748b" letter-spacing="2">ROBOT</text>
-      </svg>
-    </section>
-
-    <!-- ================= 01 ABOUT ================= -->
-    <section id="about" class="block">
-      <h2 class="sec"><span class="num">01</span><span class="grad">About me</span><i class="wire"></i></h2>
-      <p class="lead reveal">
-        Computer Science graduate (AI major) who likes the point where software meets hardware: training models,
-        building embedded Linux images, writing bare-metal firmware and making robots navigate on their own.
-        My goal is to run intelligent models on real, resource-constrained devices.
-      </p>
-      <div class="panels">
-        <article class="panel reveal" style="--c:var(--cyan)">
-          <h3 class="mono">EDUCATION</h3>
-          <p class="strong">B.Sc. Computer Science</p>
-          <p>Major: Artificial Intelligence</p>
-          <p>Misr International University</p>
-          <p>Cairo · Graduated Jul 2026</p>
-        </article>
-        <article class="panel reveal" style="--c:var(--indigo)">
-          <h3 class="mono">DIPLOMAS &amp; CERTS</h3>
-          <p class="strong">ROS 2 &amp; Robotics Diploma</p>
-          <p>Embedded Linux Diploma (Engineers Syndicate accredited)</p>
-          <p>Embedded Systems Diploma (Automotive)</p>
-          <p>Edges Academy · Cisco Network Security</p>
-        </article>
-        <article class="panel reveal" style="--c:var(--pink)">
-          <h3 class="mono">EXPERIENCE</h3>
-          <p class="strong">ML Intern · Elevvo</p>
-          <p>ML Intern · Prodigy InfoTech</p>
-          <p>ML Intern · Codveda</p>
-          <p>AI &amp; ML Summer Camp · Sprints × Microsoft</p>
-          <p>IT Intern · EGPC · STEM Expo Judge 2026</p>
-        </article>
-      </div>
-      <div class="stats">
-        <div><b class="grad" data-count="30" data-suffix="+">0</b><span>public projects</span></div>
-        <div><b class="grad" data-count="3">0</b><span>diplomas</span></div>
-        <div><b class="grad" data-count="4">0</b><span>internships</span></div>
-        <div><b class="grad" data-count="98.8" data-suffix="%" data-dec="1">0</b><span>best model accuracy</span></div>
-        <div><b class="grad" data-count="13">0</b><span>ROS 2 packages</span></div>
+      <div class="term" id="terminal">
+        <div class="term-head"><i></i><i></i><i></i><span>zeyad@lab: ~ — try typing <b>help</b></span></div>
+        <div class="term-out" id="termOut" aria-live="polite"></div>
+        <form class="term-in" id="termForm" autocomplete="off">
+          <label for="termInput" class="prompt">zeyad@lab:~$</label>
+          <input id="termInput" spellcheck="false" aria-label="Terminal command">
+        </form>
+        <div class="term-chips" id="termChips"></div>
       </div>
     </section>
 
-    <!-- ================= 02 FEATURED ================= -->
-    <section id="projects" class="block">
-      <h2 class="sec"><span class="num">02</span><span class="grad">Featured projects</span><i class="wire"></i></h2>
-      <div class="featured" id="featured"></div>
+    <!-- ============ WHAT I DO: bento with live mini-visuals ============ -->
+    <section id="what" class="block">
+      <p class="kicker">// what I do</p>
+      <h2>Four layers, one goal: <span class="grad">intelligent devices.</span></h2>
+      <div class="bento">
+        <article class="tile t-ai reveal" style="--c:var(--indigo)">
+          <canvas data-viz="nn"></canvas>
+          <div class="tile-text"><h3>Machine learning &amp; vision</h3>
+            <p>CNNs, YOLO face recognition, NLP in English &amp; Arabic, end-to-end pipelines.</p>
+            <span class="mono">TensorFlow · PyTorch · scikit-learn · OpenCV</span></div>
+        </article>
+        <article class="tile t-linux reveal" style="--c:var(--cyan)">
+          <canvas data-viz="layers"></canvas>
+          <div class="tile-text"><h3>Embedded Linux</h3>
+            <p>Custom Yocto images on QEMU, cross-compiled C++ apps and Qt6 GUIs.</p>
+            <span class="mono">Yocto · BitBake · QEMU · Qt6 · C++</span></div>
+        </article>
+        <article class="tile t-mcu reveal" style="--c:var(--amber)">
+          <canvas data-viz="scope"></canvas>
+          <div class="tile-text"><h3>Bare-metal firmware</h3>
+            <p>ATmega32 drivers and multi-ECU systems — UART, I2C, ADC, timers, PWM.</p>
+            <span class="mono">Embedded C · AVR · Proteus · simavr</span></div>
+        </article>
+        <article class="tile t-robot reveal" style="--c:var(--pink)">
+          <canvas data-viz="lidar"></canvas>
+          <div class="tile-text"><h3>Robotics</h3>
+            <p>SLAM mapping, Nav2 navigation, LiDAR robots in Gazebo.</p>
+            <span class="mono">ROS 2 · Nav2 · SLAM Toolbox · Gazebo</span></div>
+        </article>
+        <article class="tile t-stats reveal">
+          <div class="stat"><b data-count="30" data-suffix="+">0</b><span>public projects</span></div>
+          <div class="stat"><b data-count="3">0</b><span>diplomas</span></div>
+          <div class="stat"><b data-count="4">0</b><span>internships</span></div>
+          <div class="stat"><b data-count="98.8" data-dec="1" data-suffix="%">0</b><span>best accuracy</span></div>
+        </article>
+      </div>
     </section>
 
-    <!-- ================= 03 MORE ================= -->
+    <!-- ============ WORK: case studies ============ -->
+    <section id="work" class="block">
+      <p class="kicker">// selected work</p>
+      <h2>Case studies. <span class="dim">Click one to open it.</span></h2>
+      <div class="work" id="workGrid"></div>
+    </section>
+
+    <!-- ============ ALSO BUILT ============ -->
     <section id="more" class="block">
-      <h2 class="sec"><span class="num">03</span><span class="grad">More projects</span><i class="wire"></i></h2>
-      <div class="filters" role="tablist" aria-label="Filter projects">
-        <button class="chip active" data-filter="all">All</button>
-        <button class="chip" data-filter="ai">AI / ML</button>
-        <button class="chip" data-filter="emb">Embedded</button>
-        <button class="chip" data-filter="rob">Robotics</button>
-        <button class="chip" data-filter="web">Web</button>
+      <p class="kicker">// also built</p>
+      <h2>More projects</h2>
+      <div class="filters" id="filters">
+        <button class="active" data-f="all">All</button><button data-f="ai">AI / ML</button>
+        <button data-f="emb">Embedded</button><button data-f="rob">Robotics</button><button data-f="web">Web</button>
       </div>
-      <div class="minis" id="minis"></div>
+      <ul class="rows" id="rows"></ul>
     </section>
 
-    <!-- ================= 04 STACK ================= -->
-    <section id="stack" class="block">
-      <h2 class="sec"><span class="num">04</span><span class="grad">Tech stack</span><i class="wire"></i></h2>
-      <div class="stack" id="stackRows"></div>
+    <!-- ============ PATH ============ -->
+    <section id="path" class="block">
+      <p class="kicker">// path</p>
+      <h2>How I got here <span class="dim">— drag or scroll sideways</span></h2>
+      <div class="path" id="pathTrack"></div>
     </section>
 
-    <!-- ================= 05 JOURNEY ================= -->
-    <section id="journey" class="block">
-      <h2 class="sec"><span class="num">05</span><span class="grad">Journey</span><i class="wire"></i></h2>
-      <ol class="timeline" id="timeline"></ol>
-    </section>
-
-    <!-- ================= 06 CONTACT ================= -->
-    <section id="contact" class="block contact">
-      <h2 class="sec"><span class="num">06</span><span class="grad">Contact</span><i class="wire"></i></h2>
-      <p class="lead reveal">Looking for someone who can take a model from a notebook to a board, an image or a robot? Let's talk.</p>
-      <div class="contact-btns">
-        <a class="cbtn reveal" style="--c:#38bdf8" href="https://www.linkedin.com/in/zeyad-tantawy/" target="_blank" rel="noopener"><b>LinkedIn</b><span class="mono">zeyad-tantawy</span><i>→</i></a>
-        <a class="cbtn reveal" style="--c:var(--pink)" href="mailto:zeyadtantawy1@gmail.com"><b>Email</b><span class="mono">zeyadtantawy1@gmail.com</span><i>→</i></a>
-        <a class="cbtn reveal" style="--c:var(--green)" href="https://github.com/Zeyad-Tantawy1" target="_blank" rel="noopener"><b>GitHub</b><span class="mono">Zeyad-Tantawy1</span><i>→</i></a>
+    <!-- ============ TALK ============ -->
+    <section id="talk" class="block talk">
+      <p class="kicker">// let's talk</p>
+      <h2>Have a model that needs to run on <span class="grad">real hardware</span>?</h2>
+      <p class="sub">I'm looking for roles in AI, embedded Linux and robotics software. The fastest way to reach me is email.</p>
+      <div class="talk-row">
+        <button class="mail" id="copyMail"><span class="mono">zeyadtantawy1@gmail.com</span><b id="copyLabel">copy</b></button>
+        <a class="btn primary" href="mailto:zeyadtantawy1@gmail.com">Send an email</a>
+        <a class="btn ghost" href="https://www.linkedin.com/in/zeyad-tantawy/" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn ghost" href="https://github.com/Zeyad-Tantawy1" target="_blank" rel="noopener">GitHub</a>
       </div>
     </section>
   </main>
 
   <footer class="foot">
-    <p class="grad strong">Thanks for visiting</p>
-    <p class="mono">while (alive) { learn(); build(); deploy_to_hardware(); }</p>
-    <p class="small">© <span id="year"></span> Zeyad Tantawy · Cairo, Egypt</p>
+    <span class="mono">while (alive) { learn(); build(); deploy_to_hardware(); }</span>
+    <span>© <span id="year"></span> Zeyad Tantawy</span>
   </footer>
 
+  <!-- ============ case-study overlay ============ -->
+  <div class="case" id="case" role="dialog" aria-modal="true" aria-labelledby="caseTitle" hidden>
+    <div class="case-inner" id="caseInner"></div>
+  </div>
+
+  <!-- lightbox for gallery images -->
+  <div class="lightbox" id="lightbox" hidden><img alt=""><p></p></div>
+
+  <script src="data.js"></script>
   <script src="main.js"></script>
 </body>
 </html>
